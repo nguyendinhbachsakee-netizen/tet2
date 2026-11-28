@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body {
+                background-image:url("anhnen.jpg");
+                font-family: arial;
+            }
+            .thanhcongcu {
+                display: flex;
+                background: rgb(247, 242, 242);
+                height: 50px;
+                padding: 20px;
+                border: none;
+                border-radius: 10px;
+                p,a {
+                    color: blue;
+                    font-size: 20px;
+                    margin: 15px auto;
+                }
+                span {
+                    color: darkblue;
+                    font-size: 20px;
+                    position: absolute;
+                    top: 70px;
+                    left: 10px;
+                    margin: -10 auto;
+                }
+            }
+            .gioithieu {
+                background: white;
+                margin: 200px auto;
+                border-radius: 15px;
+                padding: 15px;
+                h1 {
+                    text-align: center;
+                }
+                button {
+                    text-align: center;
+                    display: block;
+                    margin: 0px auto;
+                    font-size: 30px;
+                    background:rgb(0, 15, 155);
+                    color: white;
+                    padding: 10px 15px;
+                    border: none;
+                    border-radius: 15px;
+                }
+            }
+            .dong2 {
+                color: rgb(104, 94, 241);
+                font-size: 30px;
+            }
+
+        </style>
+    </head>
+    <body>
+        <div class="thanhcongcu">
+            <img src="logo.jpg">
+            <span>Sakeweb</span>
+            <a href="index.html">Trang chủ</a>
+            <a href="khampha.html">Khám phá</a>
+            <a href="tacgia.html">Tác giả</a>
+        </div>
+        <div class="gioithieu">
+            <h1>Đón tết cùng kê</h1>
+            <h1 class="dong2">Hãy cùng bấm vào nút bên dưới để nhận những lời chúc thân yêu nhé</h1>
+            <button onclick=chay()>Bấm vào đây nhé</button>
+        </div>
+    </body>
+    <script>
+        function chay() {
+            window.location.href = "tet.html";
+        }
+    </script>
+</html>

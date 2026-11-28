@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body {
+                background-image:url("anhnen.jpg");
+                font-family: arial;
+            }
+            .thanhcongcu {
+                display: flex;
+                background: rgb(247, 242, 242);
+                height: 50px;
+                padding: 20px;
+                border: none;
+                border-radius: 10px;
+                p,a {
+                    color: blue;
+                    font-size: 20px;
+                    margin: 15px auto;
+                }
+                span {
+                    color: darkblue;
+                    font-size: 20px;
+                    position: absolute;
+                    top: 70px;
+                    left: 10px;
+                    margin: -10 auto;
+                }
+            }
+            .gioithieu {
+                background: white;
+                margin: 200px auto;
+                border-radius: 15px;
+                padding: 20px;
+                h1 {
+                    text-align: center;
+                }
+                button {
+                    text-align: center;
+                    margin: 0px 15px;
+                    font-size: 30px;
+                    background:rgb(0, 15, 155);
+                    color: white;
+                    padding: 10px 15px;
+                    border: none;
+                    border-radius: 15px;
+                }
+                p {
+                    color: darkblue;
+                    text-align: center;
+                    padding: 5px;
+                    font-size: 20px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="thanhcongcu">
+            <img src="logo.jpg">
+            <span>Sakeweb</span>
+            <a href="index.html">Trang chủ</a>
+            <a href="khampha.html">Khám phá</a>
+            <a href="tacgia.html">Tác giả</a>
+        </div>
+        <div class="gioithieu">
+            <h1>chúc tất cả mọi người một năm mới đầy bình an và hạnh phúc</h1>
+            <button onclick=chay(this) value="1" onclick="chay()">hộp mù 1</button>
+            <button onclick=chay(this) value="2" onclick="chay()">hộp mù 2</button>
+            <button onclick=chay(this) value="3" onclick="chay()">hộp mù 3</button>
+            <button onclick=chay(this) value="4" onclick="chay()">hộp mù 4</button>
+            <button onclick=chay(this) value="5" onclick="chay()">hộp mù 5</button>
+            <button onclick=chay(this) value="6" onclick="chay()">hộp mù 6</button>
+            <button onclick=chay(this) value="7" onclick="chay()">hộp mù 7</button>
+            <button onclick=chay(this) value="8" onclick="chay()">hộp mù 8</button>
+            <button onclick=chay(this) value="9" onclick="chay()">hộp mù 9</button>
+        </div>
+    </body>
+    <script>
+        function chay(nut) {
+            const noidung = nut.value;
+            const loichuc = [
+                "Chúc mọi người năm mới an khang thịnh vượng!",
+                "Chúc mọi người một năm mới tràn đầy niềm vui!",
+                "Chúc năm mới học giỏi, điểm cao!",
+                "Chúc mọi người tiền vào như nước!",
+                "Chúc gia đình mọi người năm mới bình an!",
+                "Chúc mọi ước mơ đều thành hiện thực!",
+                "Chúc mọi người luôn vui vẻ và yêu đời!",
+                "Chúc mọi người may mắn quanh năm!",
+                "Chúc mọi người một năm mới hạnh phúc!"
+];
+            if (noidung === "1") {
+                alert(loichuc[0]);
+            }
+            if (noidung === "2") {
+                alert(loichuc[1]);
+            }
+            if (noidung === "3") {
+                alert(loichuc[2]);
+            }
+            if (noidung === "4") {
+                alert(loichuc[3]);
+            }
+            if (noidung === "5") {
+                alert(loichuc[4]);
+            }
+            if (noidung === "6") {
+                alert(loichuc[5]);
+            }
+            if (noidung === "7") {
+                alert(loichuc[6]);
+            }
+            if (noidung === "8") {
+                alert(loichuc[7]);
+            }
+            if (noidung === "9") {
+                alert(loichuc[8]);
+            }
+        }
+    </script>
+</html>
